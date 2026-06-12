@@ -1,0 +1,193 @@
+2021-03-22 13:40:15,976 - Model - INFO - PARAMETER ...
+2021-03-22 13:40:15,977 - Model - INFO - Namespace(batch_size=32, gpu='2', log_dir='pointnet2_sem_seg', num_point=4096, num_votes=3, test_area=5, visual=False)
+2021-03-22 13:45:50,923 - Model - INFO - The number of test data is: 68
+2021-03-22 13:46:06,501 - Model - INFO - ---- EVALUATION WHOLE SCENE----
+2021-03-22 13:54:10,224 - Model - INFO - Mean IoU of Area_5_office_1: 0.5885
+2021-03-22 14:01:33,975 - Model - INFO - Mean IoU of Area_5_office_10: 0.6179
+2021-03-22 14:38:11,357 - Model - INFO - Mean IoU of Area_5_conferenceRoom_3: 0.6024
+2021-03-22 14:59:34,010 - Model - INFO - Mean IoU of Area_5_office_15: 0.5891
+2021-03-22 15:24:52,909 - Model - INFO - Mean IoU of Area_5_lobby_1: 0.7761
+2021-03-22 15:30:55,276 - Model - INFO - Mean IoU of Area_5_office_27: 0.6575
+2021-03-22 16:07:05,579 - Model - INFO - Mean IoU of Area_5_hallway_13: 0.6365
+2021-03-22 16:38:57,175 - Model - INFO - Mean IoU of Area_5_office_41: 0.6261
+2021-03-22 16:57:27,187 - Model - INFO - Mean IoU of Area_5_office_18: 0.6153
+2021-03-22 17:06:25,938 - Model - INFO - Mean IoU of Area_5_office_12: 0.5852
+2021-03-22 17:13:30,382 - Model - INFO - Mean IoU of Area_5_office_28: 0.6707
+2021-03-22 17:21:46,557 - Model - INFO - Mean IoU of Area_5_office_31: 0.6153
+2021-03-22 17:26:49,769 - Model - INFO - Mean IoU of Area_5_office_26: 0.5207
+2021-03-22 17:36:58,881 - Model - INFO - Mean IoU of Area_5_office_35: 0.7640
+2021-03-22 23:59:28,625 - Model - INFO - Mean IoU of Area_5_hallway_2: 0.7175
+2021-03-23 00:14:06,973 - Model - INFO - Mean IoU of Area_5_office_39: 0.6135
+2021-03-23 00:52:12,769 - Model - INFO - Mean IoU of Area_5_office_24: 0.5573
+2021-03-23 01:08:37,853 - Model - INFO - Mean IoU of Area_5_office_14: 0.6230
+2021-03-23 01:11:29,081 - Model - INFO - Mean IoU of Area_5_storage_4: 0.6659
+2021-03-23 01:28:36,731 - Model - INFO - Mean IoU of Area_5_hallway_6: 0.6781
+2021-03-23 02:06:28,342 - Model - INFO - Mean IoU of Area_5_office_19: 0.7059
+2021-03-23 02:14:30,956 - Model - INFO - Mean IoU of Area_5_office_42: 0.6049
+2021-03-23 03:50:57,178 - Model - INFO - Mean IoU of Area_5_office_40: 0.4828
+2021-03-23 03:57:10,565 - Model - INFO - Mean IoU of Area_5_office_4: 0.7075
+2021-03-23 04:04:08,882 - Model - INFO - Mean IoU of Area_5_office_32: 0.6113
+2021-03-23 05:12:29,614 - Model - INFO - Mean IoU of Area_5_office_37: 0.4237
+2021-03-23 05:25:57,774 - Model - INFO - Mean IoU of Area_5_office_36: 0.6645
+2021-03-23 05:30:57,288 - Model - INFO - Mean IoU of Area_5_office_6: 0.6999
+2021-03-23 05:34:10,814 - Model - INFO - Mean IoU of Area_5_hallway_14: 0.7079
+2021-03-23 06:04:14,884 - Model - INFO - Mean IoU of Area_5_office_29: 0.5924
+2021-03-23 06:09:53,963 - Model - INFO - Mean IoU of Area_5_office_3: 0.7578
+2021-03-23 06:15:24,359 - Model - INFO - Mean IoU of Area_5_hallway_4: 0.4651
+2021-03-23 06:20:05,846 - Model - INFO - Mean IoU of Area_5_storage_1: 0.3533
+2021-03-23 06:26:04,559 - Model - INFO - Mean IoU of Area_5_office_11: 0.6504
+2021-03-23 06:32:53,686 - Model - INFO - Mean IoU of Area_5_office_8: 0.6385
+2021-03-23 06:38:59,374 - Model - INFO - Mean IoU of Area_5_office_34: 0.6091
+2021-03-23 07:29:16,087 - Model - INFO - Mean IoU of Area_5_office_21: 0.6285
+2021-03-23 07:36:48,993 - Model - INFO - Mean IoU of Area_5_storage_2: 0.4328
+2021-03-23 07:40:48,011 - Model - INFO - Mean IoU of Area_5_office_9: 0.7193
+2021-03-23 07:42:18,540 - Model - INFO - Mean IoU of Area_5_office_30: 0.8101
+2021-03-23 07:49:04,036 - Model - INFO - Mean IoU of Area_5_hallway_11: 0.8154
+2021-03-23 08:41:39,690 - Model - INFO - Mean IoU of Area_5_conferenceRoom_2: 0.6049
+2021-03-23 08:45:25,196 - Model - INFO - Mean IoU of Area_5_office_5: 0.8352
+2021-03-23 08:52:35,233 - Model - INFO - Mean IoU of Area_5_hallway_12: 0.6916
+2021-03-23 08:59:25,839 - Model - INFO - Mean IoU of Area_5_office_7: 0.6239
+2021-03-23 09:01:18,197 - Model - INFO - Mean IoU of Area_5_hallway_8: 0.6584
+2021-03-23 09:07:32,416 - Model - INFO - Mean IoU of Area_5_office_33: 0.6477
+2021-03-23 09:29:47,860 - Model - INFO - Mean IoU of Area_5_hallway_9: 0.5687
+2021-03-23 10:52:54,462 - Model - INFO - Mean IoU of Area_5_office_38: 0.3907
+2021-03-23 11:24:48,653 - Model - INFO - Mean IoU of Area_5_hallway_10: 0.8178
+2021-03-23 11:38:13,811 - Model - INFO - Mean IoU of Area_5_office_13: 0.6312
+2021-03-23 11:45:05,688 - Model - INFO - Mean IoU of Area_5_WC_2: 0.7661
+2021-03-23 11:53:47,220 - Model - INFO - Mean IoU of Area_5_office_23: 0.6462
+2021-03-23 11:58:07,511 - Model - INFO - Mean IoU of Area_5_pantry_1: 0.7116
+2021-03-23 12:06:09,280 - Model - INFO - Mean IoU of Area_5_office_22: 0.6502
+2021-03-23 12:17:21,391 - Model - INFO - Mean IoU of Area_5_office_17: 0.5784
+2021-03-23 12:26:08,789 - Model - INFO - Mean IoU of Area_5_WC_1: 0.7258
+2021-03-23 12:34:21,005 - Model - INFO - Mean IoU of Area_5_office_2: 0.7176
+2021-03-23 14:53:38,858 - Model - INFO - Mean IoU of Area_5_hallway_5: 0.5241
+2021-03-23 15:09:10,854 - Model - INFO - Mean IoU of Area_5_conferenceRoom_1: 0.5500
+2021-03-23 15:41:32,436 - Model - INFO - Mean IoU of Area_5_hallway_15: 0.5137
+2021-03-23 15:49:09,586 - Model - INFO - Mean IoU of Area_5_office_16: 0.6031
+2021-03-23 16:13:21,947 - Model - INFO - Mean IoU of Area_5_hallway_7: 0.7646
+2021-03-23 16:35:25,771 - Model - INFO - Mean IoU of Area_5_hallway_3: 0.7395
+2021-03-23 16:35:42,819 - Model - INFO - Mean IoU of Area_5_storage_3: 0.5660
+2021-03-23 16:41:52,716 - Model - INFO - Mean IoU of Area_5_office_25: 0.6903
+2021-03-23 16:46:08,458 - Model - INFO - Mean IoU of Area_5_office_20: 0.5930
+2021-03-23 22:45:28,676 - Model - INFO - Mean IoU of Area_5_hallway_1: 0.3561
+2021-03-23 22:45:35,270 - Model - INFO - ------- IoU --------
+class ceiling       , IoU: 0.894 
+class floor         , IoU: 0.977 
+class wall          , IoU: 0.754 
+class beam          , IoU: 0.000 
+class column        , IoU: 0.018 
+class window        , IoU: 0.583 
+class door          , IoU: 0.195 
+class table         , IoU: 0.692 
+class chair         , IoU: 0.790 
+class sofa          , IoU: 0.462 
+class bookcase      , IoU: 0.591 
+class board         , IoU: 0.587 
+class clutter       , IoU: 0.416 
+
+2021-03-23 22:45:35,271 - Model - INFO - eval point avg class IoU: 0.535313
+2021-03-23 22:45:35,271 - Model - INFO - eval whole scene point avg class acc: 0.620289
+2021-03-23 22:45:35,271 - Model - INFO - eval whole scene point accuracy: 0.829893
+2026-01-19 10:30:41,058 - Model - INFO - PARAMETER ...
+2026-01-19 10:30:41,058 - Model - INFO - Namespace(batch_size=16, gpu='0', num_point=4096, log_dir='pointnet2_sem_seg', visual=True, test_area=5, num_votes=3)
+2026-01-19 10:37:26,948 - Model - INFO - PARAMETER ...
+2026-01-19 10:37:26,949 - Model - INFO - Namespace(batch_size=16, gpu='0', num_point=4096, log_dir='pointnet2_sem_seg', visual=True, test_area=5, num_votes=3)
+2026-01-19 10:40:49,440 - Model - INFO - PARAMETER ...
+2026-01-19 10:40:49,441 - Model - INFO - Namespace(batch_size=16, gpu='0', num_point=4096, log_dir='pointnet2_sem_seg', visual=True, test_area=5, num_votes=3)
+2026-01-19 10:42:28,577 - Model - INFO - PARAMETER ...
+2026-01-19 10:42:28,577 - Model - INFO - Namespace(batch_size=16, gpu='0', num_point=4096, log_dir='pointnet2_sem_seg', visual=True, test_area=5, num_votes=3)
+2026-01-19 10:45:44,169 - Model - INFO - PARAMETER ...
+2026-01-19 10:45:44,170 - Model - INFO - Namespace(batch_size=16, gpu='0', num_point=4096, log_dir='pointnet2_sem_seg', visual=True, test_area=5, num_votes=3)
+2026-01-19 10:51:10,661 - Model - INFO - PARAMETER ...
+2026-01-19 10:51:10,662 - Model - INFO - Namespace(batch_size=16, gpu='0', num_point=4096, log_dir='pointnet2_sem_seg', visual=True, test_area=5, num_votes=3)
+2026-01-19 10:51:19,660 - Model - INFO - The number of test data is: 67
+2026-01-19 10:51:20,034 - Model - INFO - ---- EVALUATION WHOLE SCENE----
+2026-01-19 10:54:21,737 - Model - INFO - PARAMETER ...
+2026-01-19 10:54:21,739 - Model - INFO - Namespace(batch_size=16, gpu='0', num_point=4096, log_dir='pointnet2_sem_seg', visual=True, test_area=5, num_votes=3)
+2026-01-19 10:54:30,972 - Model - INFO - The number of test data is: 67
+2026-01-19 10:54:31,303 - Model - INFO - ---- EVALUATION WHOLE SCENE----
+2026-01-19 10:55:37,708 - Model - INFO - Mean IoU of Area_5_hallway_11: 0.8153
+2026-01-19 10:56:50,495 - Model - INFO - Mean IoU of Area_5_hallway_12: 0.7547
+2026-01-19 10:57:55,574 - Model - INFO - Mean IoU of Area_5_office_1: 0.5847
+2026-01-19 11:00:45,129 - Model - INFO - Mean IoU of Area_5_hallway_13: 0.6574
+2026-01-19 11:01:34,853 - Model - INFO - Mean IoU of Area_5_hallway_14: 0.7750
+2026-01-19 11:04:20,325 - Model - INFO - Mean IoU of Area_5_hallway_15: 0.5420
+2026-01-19 11:22:54,678 - Model - INFO - Mean IoU of Area_5_hallway_2: 0.7322
+2026-01-19 11:25:05,740 - Model - INFO - Mean IoU of Area_5_hallway_3: 0.7272
+2026-01-19 11:27:25,672 - Model - INFO - Mean IoU of Area_5_lobby_1: 0.7967
+2026-01-19 11:28:34,125 - Model - INFO - Mean IoU of Area_5_office_10: 0.6851
+2026-01-19 11:29:41,828 - Model - INFO - Mean IoU of Area_5_office_11: 0.7120
+2026-01-19 11:30:51,304 - Model - INFO - Mean IoU of Area_5_office_12: 0.6721
+2026-01-19 11:32:19,232 - Model - INFO - Mean IoU of Area_5_office_13: 0.6795
+2026-01-19 11:34:09,560 - Model - INFO - Mean IoU of Area_5_office_14: 0.6833
+2026-01-19 11:36:14,806 - Model - INFO - Mean IoU of Area_5_office_15: 0.6423
+2026-01-19 11:37:19,666 - Model - INFO - Mean IoU of Area_5_office_16: 0.5810
+2026-01-19 11:38:40,889 - Model - INFO - Mean IoU of Area_5_office_17: 0.6338
+2026-01-19 11:40:36,330 - Model - INFO - Mean IoU of Area_5_office_18: 0.6514
+2026-01-19 11:43:53,594 - Model - INFO - Mean IoU of Area_5_office_19: 0.6969
+2026-01-19 11:45:06,766 - Model - INFO - Mean IoU of Area_5_office_2: 0.6757
+2026-01-19 11:45:42,991 - Model - INFO - Mean IoU of Area_5_office_20: 0.6182
+2026-01-19 11:50:02,909 - Model - INFO - Mean IoU of Area_5_office_21: 0.6558
+2026-01-19 11:51:09,365 - Model - INFO - Mean IoU of Area_5_office_22: 0.7170
+2026-01-19 11:52:16,252 - Model - INFO - Mean IoU of Area_5_office_23: 0.6549
+2026-01-19 11:55:11,203 - Model - INFO - Mean IoU of Area_5_office_24: 0.5928
+2026-01-19 11:56:03,771 - Model - INFO - Mean IoU of Area_5_office_25: 0.7250
+2026-01-19 11:56:54,261 - Model - INFO - Mean IoU of Area_5_office_26: 0.5633
+2026-01-19 11:57:49,434 - Model - INFO - Mean IoU of Area_5_office_27: 0.6681
+2026-01-19 11:58:46,445 - Model - INFO - Mean IoU of Area_5_office_28: 0.6551
+2026-01-19 12:01:51,989 - Model - INFO - Mean IoU of Area_5_office_29: 0.5803
+2026-01-19 12:03:00,113 - Model - INFO - Mean IoU of Area_5_office_3: 0.7819
+2026-01-19 12:03:31,325 - Model - INFO - Mean IoU of Area_5_office_30: 0.7651
+2026-01-19 12:04:34,292 - Model - INFO - Mean IoU of Area_5_office_31: 0.5967
+2026-01-19 12:05:40,012 - Model - INFO - Mean IoU of Area_5_office_32: 0.5817
+2026-01-19 12:06:48,633 - Model - INFO - Mean IoU of Area_5_office_33: 0.6534
+2026-01-19 12:07:55,866 - Model - INFO - Mean IoU of Area_5_office_34: 0.5874
+2026-01-19 12:09:09,022 - Model - INFO - Mean IoU of Area_5_office_35: 0.7707
+2026-01-19 12:10:52,558 - Model - INFO - Mean IoU of Area_5_office_36: 0.6544
+2026-01-19 12:16:34,473 - Model - INFO - Mean IoU of Area_5_office_37: 0.4251
+2026-01-19 12:22:52,081 - Model - INFO - Mean IoU of Area_5_office_38: 0.3737
+2026-01-19 12:24:35,824 - Model - INFO - Mean IoU of Area_5_office_39: 0.6172
+2026-01-19 12:25:40,603 - Model - INFO - Mean IoU of Area_5_office_4: 0.6610
+2026-01-19 12:32:29,060 - Model - INFO - Mean IoU of Area_5_office_40: 0.4467
+2026-01-19 12:35:16,442 - Model - INFO - Mean IoU of Area_5_office_41: 0.6194
+2026-01-19 12:36:30,192 - Model - INFO - Mean IoU of Area_5_office_42: 0.6456
+2026-01-19 12:37:31,751 - Model - INFO - Mean IoU of Area_5_WC_1: 0.7115
+2026-01-19 12:38:25,059 - Model - INFO - Mean IoU of Area_5_office_5: 0.7928
+2026-01-19 12:39:21,284 - Model - INFO - Mean IoU of Area_5_WC_2: 0.6718
+2026-01-19 12:40:25,313 - Model - INFO - Mean IoU of Area_5_hallway_4: 0.5444
+2026-01-19 12:42:05,119 - Model - INFO - Mean IoU of Area_5_conferenceRoom_1: 0.5442
+2026-01-19 12:52:25,212 - Model - INFO - Mean IoU of Area_5_hallway_5: 0.6635
+2026-01-19 12:57:13,502 - Model - INFO - Mean IoU of Area_5_conferenceRoom_2: 0.5395
+2026-01-19 12:59:28,953 - Model - INFO - Mean IoU of Area_5_hallway_7: 0.7762
+2026-01-19 13:02:27,428 - Model - INFO - Mean IoU of Area_5_conferenceRoom_3: 0.5964
+2026-01-19 13:03:33,687 - Model - INFO - Mean IoU of Area_5_office_6: 0.7486
+2026-01-19 13:16:35,081 - Model - INFO - Mean IoU of Area_5_hallway_1: 0.3484
+2026-01-19 13:17:25,215 - Model - INFO - Mean IoU of Area_5_hallway_8: 0.6679
+2026-01-19 13:20:01,877 - Model - INFO - Mean IoU of Area_5_hallway_10: 0.8327
+2026-01-19 13:22:16,371 - Model - INFO - Mean IoU of Area_5_hallway_9: 0.5477
+2026-01-19 13:23:27,944 - Model - INFO - Mean IoU of Area_5_office_7: 0.7018
+2026-01-19 13:24:40,735 - Model - INFO - Mean IoU of Area_5_office_8: 0.6855
+2026-01-19 13:25:36,033 - Model - INFO - Mean IoU of Area_5_office_9: 0.7225
+2026-01-19 13:26:25,701 - Model - INFO - Mean IoU of Area_5_pantry_1: 0.7394
+2026-01-19 13:27:20,637 - Model - INFO - Mean IoU of Area_5_storage_1: 0.3574
+2026-01-19 13:28:35,851 - Model - INFO - Mean IoU of Area_5_storage_2: 0.4014
+2026-01-19 13:28:46,087 - Model - INFO - Mean IoU of Area_5_storage_3: 0.4629
+2026-01-19 13:29:26,084 - Model - INFO - Mean IoU of Area_5_storage_4: 0.6480
+2026-01-19 13:29:29,196 - Model - INFO - ------- IoU --------
+class ceiling       , IoU: 0.906 
+class floor         , IoU: 0.970 
+class wall          , IoU: 0.756 
+class beam          , IoU: 0.000 
+class column        , IoU: 0.063 
+class window        , IoU: 0.582 
+class door          , IoU: 0.196 
+class table         , IoU: 0.695 
+class chair         , IoU: 0.747 
+class sofa          , IoU: 0.517 
+class bookcase      , IoU: 0.621 
+class board         , IoU: 0.587 
+class clutter       , IoU: 0.429 
+
+2026-01-19 13:29:29,197 - Model - INFO - eval point avg class IoU: 0.543659
+2026-01-19 13:29:29,197 - Model - INFO - eval whole scene point avg class acc: 0.642614
+2026-01-19 13:29:29,197 - Model - INFO - eval whole scene point accuracy: 0.834451

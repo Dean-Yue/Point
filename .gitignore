@@ -1,0 +1,37 @@
+# Local Git metadata from the three source repositories.
+**/.git/
+_upload_git_metadata/
+.upload-git/
+
+# Datasets are intentionally excluded from the company repository.
+/Pointcept/data/
+/Pointnet2_PyTorch/pointnet2/data/modelnet40_normal_resampled/
+/Pointnet2_PyTorch/pointnet2/data/modelnet40_normal_resampled_cache/
+/Pointnet2_PyTorch/pointnet2/data/modelnet40_ply_hdf5_2048/
+
+# Generated caches and build products.
+**/__pycache__/
+**/*.py[cod]
+**/build/
+**/dist/
+**/*.egg-info/
+**/.ipynb_checkpoints/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.vscode/
+**/.idea/
+**/*.so
+**/*.o
+**/*.obj
+**/*.ninja*
+
+# Experiment outputs that are not model checkpoints.
+**/wandb/
+**/test_results/
+**/result/
+**/result_hf/
+**/boundary_vis/
+**/my_inference_result/
+**/events.out.tfevents.*
+**/*.log
+
